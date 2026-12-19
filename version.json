@@ -1,8 +1,10 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-19 17:49",
+  "date": "2026-12-20 02:17",
   "changes": [
+    "fix(risk): quickScan 未命中路径 500ms 节流（热路径不再每次 syscall）\u0000",
+    "hook 自检（每分片/每次取地址）\u0000",
     "chore(sdk): rebuild libmintvsdk.so",
     "— 推 HEAD:main\u0000",
     "client main (skip public/apk)\u0000"
@@ -10,8 +12,10 @@
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-19 17:49",
+      "date": "2026-12-20 02:17",
       "changes": [
+        "fix(risk): quickScan 未命中路径 500ms 节流（热路径不再每次 syscall）\u0000",
+        "hook 自检（每分片/每次取地址）\u0000",
         "chore(sdk): rebuild libmintvsdk.so",
         "— 推 HEAD:main\u0000",
         "client main (skip public/apk)\u0000"

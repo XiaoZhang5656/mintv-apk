@@ -1,10 +1,11 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-20 11:45",
+  "date": "2026-12-20 03:58",
   "changes": [
-    "fix(tunnel): cloudflared 在 Android 无系统 CA（Go x509 找不到 /etc/ssl）→ 拼系统 CA bundle 传 SSL_CERT_FILE\u0000",
     "chore(sdk): rebuild libmintvsdk.so",
+    "fix(tunnel): watchdog 对 429 用独立退避（5s..600s + 抖动，成功后重置）\u0000",
+    "fix(tunnel): cloudflared 在 Android 无系统 CA（Go x509 找不到 /etc/ssl）→ 拼系统 CA bundle 传 SSL_CERT_FILE\u0000",
     "fix(risk): quickScan 未命中路径 500ms 节流（热路径不再每次 syscall）\u0000",
     "hook 自检（每分片/每次取地址）\u0000",
     "— 推 HEAD:main\u0000",
@@ -13,10 +14,11 @@
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-20 11:45",
+      "date": "2026-12-20 03:58",
       "changes": [
-        "fix(tunnel): cloudflared 在 Android 无系统 CA（Go x509 找不到 /etc/ssl）→ 拼系统 CA bundle 传 SSL_CERT_FILE\u0000",
         "chore(sdk): rebuild libmintvsdk.so",
+        "fix(tunnel): watchdog 对 429 用独立退避（5s..600s + 抖动，成功后重置）\u0000",
+        "fix(tunnel): cloudflared 在 Android 无系统 CA（Go x509 找不到 /etc/ssl）→ 拼系统 CA bundle 传 SSL_CERT_FILE\u0000",
         "fix(risk): quickScan 未命中路径 500ms 节流（热路径不再每次 syscall）\u0000",
         "hook 自检（每分片/每次取地址）\u0000",
         "— 推 HEAD:main\u0000",

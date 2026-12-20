@@ -1,9 +1,10 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-20 05:53",
+  "date": "2026-12-20 07:53",
   "changes": [
     "chore(sdk): rebuild libmintvsdk.so",
+    "feat(p2p): 局域网候选（lanAddr/lanPort 上报 + 同 /24 的 LAN 直连候选 PEER_CH_LAN，优先级最高）\u0000",
     "fix(p2p): rudp_http_get 超时 60s→8s（失败不再让 /seg 卡死）\u0000",
     "feat(p2p): playlist 共享兜底（/pub/<tok>/playlist）+ v6 host 剥方括号；tracker seq<0 不过窗口\u0000",
     "fix(p2p): 404 不算邻居失败、隧道读超时 90s→25s、blacklist 阈值用服务端 config（3 次/120s）\u0000",
@@ -11,15 +12,15 @@
     "fix(tunnel): cloudflared 在 Android 无系统 CA（Go x509 找不到 /etc/ssl）→ 拼系统 CA bundle 传 SSL_CERT_FILE\u0000",
     "fix(risk): quickScan 未命中路径 500ms 节流（热路径不再每次 syscall）\u0000",
     "hook 自检（每分片/每次取地址）\u0000",
-    "— 推 HEAD:main\u0000",
-    "client main (skip public/apk)\u0000"
+    "— 推 HEAD:main\u0000"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-20 05:53",
+      "date": "2026-12-20 07:53",
       "changes": [
         "chore(sdk): rebuild libmintvsdk.so",
+        "feat(p2p): 局域网候选（lanAddr/lanPort 上报 + 同 /24 的 LAN 直连候选 PEER_CH_LAN，优先级最高）\u0000",
         "fix(p2p): rudp_http_get 超时 60s→8s（失败不再让 /seg 卡死）\u0000",
         "feat(p2p): playlist 共享兜底（/pub/<tok>/playlist）+ v6 host 剥方括号；tracker seq<0 不过窗口\u0000",
         "fix(p2p): 404 不算邻居失败、隧道读超时 90s→25s、blacklist 阈值用服务端 config（3 次/120s）\u0000",
@@ -27,8 +28,7 @@
         "fix(tunnel): cloudflared 在 Android 无系统 CA（Go x509 找不到 /etc/ssl）→ 拼系统 CA bundle 传 SSL_CERT_FILE\u0000",
         "fix(risk): quickScan 未命中路径 500ms 节流（热路径不再每次 syscall）\u0000",
         "hook 自检（每分片/每次取地址）\u0000",
-        "— 推 HEAD:main\u0000",
-        "client main (skip public/apk)\u0000"
+        "— 推 HEAD:main\u0000"
       ]
     }
   ],

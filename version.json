@@ -1,34 +1,34 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-20 15:46",
+  "date": "2026-12-21 01:27",
   "changes": [
+    "fix(ffmpeg): cross 目录补 strings/objcopy/cpp/ld（x264 configure 拼 $cross_prefix+tool）\u0000",
+    "linux-androideabi21\u0000",
+    "prefix 符号链接目录），x264 交叉配置\u0000",
     "chore(relay): rebuild libmintvrelay.so",
+    "— MvRelay/RelayBridge + 设置项「内网源中继」+ 管理/添加弹窗 + 生命周期 + CI 拉 relay/ffmpeg\u0000",
     "lpthread（bionic 没有独立 libpthread）\u0000",
     "chore(sdk): rebuild libmintvsdk.so",
     "feat(sdk/relay): 补齐打洞/STUN/UDP隧道/CF隧道/relay上报 日志\u0000",
     "fix(relay): build.sh cd 到自己目录（CI 找不到 src/mvrelay.c）\u0000",
-    "4）\u0000",
-    "feat(sdk): 排查日志补全（CF 隧道/供片/拉片/周期摘要）+ peer 级冷却（本地指数退避，不上传 tracker）\u0000",
-    "内网源中继（ffmpeg 任务 + HTTP 命令接口 + cloudflared 隧道 + tracker 上报）\u0000",
-    "feat(timeout): 超时参数配置化（服务端下发）+ /m3u8 总预算（按实测调：隧道读 20s，预算 12s）\u0000",
-    "fix(sdk): /m3u8 重载 master 也走邻居 playlist 兜底（统一 master_peer_fallback）；tunnel 解析失败日志节流\u0000"
+    "4）\u0000"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-20 15:46",
+      "date": "2026-12-21 01:27",
       "changes": [
+        "fix(ffmpeg): cross 目录补 strings/objcopy/cpp/ld（x264 configure 拼 $cross_prefix+tool）\u0000",
+        "linux-androideabi21\u0000",
+        "prefix 符号链接目录），x264 交叉配置\u0000",
         "chore(relay): rebuild libmintvrelay.so",
+        "— MvRelay/RelayBridge + 设置项「内网源中继」+ 管理/添加弹窗 + 生命周期 + CI 拉 relay/ffmpeg\u0000",
         "lpthread（bionic 没有独立 libpthread）\u0000",
         "chore(sdk): rebuild libmintvsdk.so",
         "feat(sdk/relay): 补齐打洞/STUN/UDP隧道/CF隧道/relay上报 日志\u0000",
         "fix(relay): build.sh cd 到自己目录（CI 找不到 src/mvrelay.c）\u0000",
-        "4）\u0000",
-        "feat(sdk): 排查日志补全（CF 隧道/供片/拉片/周期摘要）+ peer 级冷却（本地指数退避，不上传 tracker）\u0000",
-        "内网源中继（ffmpeg 任务 + HTTP 命令接口 + cloudflared 隧道 + tracker 上报）\u0000",
-        "feat(timeout): 超时参数配置化（服务端下发）+ /m3u8 总预算（按实测调：隧道读 20s，预算 12s）\u0000",
-        "fix(sdk): /m3u8 重载 master 也走邻居 playlist 兜底（统一 master_peer_fallback）；tunnel 解析失败日志节流\u0000"
+        "4）\u0000"
       ]
     }
   ],

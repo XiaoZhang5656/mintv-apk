@@ -1,9 +1,10 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-20 05:38",
+  "date": "2026-12-20 05:53",
   "changes": [
     "chore(sdk): rebuild libmintvsdk.so",
+    "fix(p2p): rudp_http_get 超时 60s→8s（失败不再让 /seg 卡死）\u0000",
     "feat(p2p): playlist 共享兜底（/pub/<tok>/playlist）+ v6 host 剥方括号；tracker seq<0 不过窗口\u0000",
     "fix(p2p): 404 不算邻居失败、隧道读超时 90s→25s、blacklist 阈值用服务端 config（3 次/120s）\u0000",
     "fix(tunnel): watchdog 对 429 用独立退避（5s..600s + 抖动，成功后重置）\u0000",
@@ -16,9 +17,10 @@
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-20 05:38",
+      "date": "2026-12-20 05:53",
       "changes": [
         "chore(sdk): rebuild libmintvsdk.so",
+        "fix(p2p): rudp_http_get 超时 60s→8s（失败不再让 /seg 卡死）\u0000",
         "feat(p2p): playlist 共享兜底（/pub/<tok>/playlist）+ v6 host 剥方括号；tracker seq<0 不过窗口\u0000",
         "fix(p2p): 404 不算邻居失败、隧道读超时 90s→25s、blacklist 阈值用服务端 config（3 次/120s）\u0000",
         "fix(tunnel): watchdog 对 429 用独立退避（5s..600s + 抖动，成功后重置）\u0000",

@@ -1,9 +1,10 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-20 19:04",
+  "date": "2026-12-20 19:19",
   "changes": [
     "chore(relay): rebuild libmintvrelay.so",
+    "feat(relay): relayId 持久化（SharedPreferences → MvRelay.setRelayId，init 优先沿用）…",
     "fix(relay/ffmpeg): mvrelay_init 不再阻塞等隧道（后台线程起隧道，就绪后 kick 上报）…",
     "— relay 由服务端下发配置，用户不可见\u0000",
     "kit（FfmpegCli 子进程执行器；LiveTranscoder/AndroidMediaTasks/StreamProbe 迁移；删 ffmpeg-kit 依赖）\u0000",
@@ -11,15 +12,15 @@
     "-extra-libs 的 -lpthread（Android bionic 无独立 libpthread）\u0000",
     "fix(ffmpeg): configure 失败时打印 ffbuild/config.log 尾部（定位 C compiler test 原因）\u0000",
     "— 去掉 -static（由 lib/ 静态库链接决定），ldflags 用 -fPIE -pie\u0000",
-    "fix(ffmpeg): cross 目录补 strings/objcopy/cpp/ld（x264 configure 拼 $cross_prefix+tool）\u0000",
-    "linux-androideabi21\u0000"
+    "fix(ffmpeg): cross 目录补 strings/objcopy/cpp/ld（x264 configure 拼 $cross_prefix+tool）\u0000"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-20 19:04",
+      "date": "2026-12-20 19:19",
       "changes": [
         "chore(relay): rebuild libmintvrelay.so",
+        "feat(relay): relayId 持久化（SharedPreferences → MvRelay.setRelayId，init 优先沿用）…",
         "fix(relay/ffmpeg): mvrelay_init 不再阻塞等隧道（后台线程起隧道，就绪后 kick 上报）…",
         "— relay 由服务端下发配置，用户不可见\u0000",
         "kit（FfmpegCli 子进程执行器；LiveTranscoder/AndroidMediaTasks/StreamProbe 迁移；删 ffmpeg-kit 依赖）\u0000",
@@ -27,8 +28,7 @@
         "-extra-libs 的 -lpthread（Android bionic 无独立 libpthread）\u0000",
         "fix(ffmpeg): configure 失败时打印 ffbuild/config.log 尾部（定位 C compiler test 原因）\u0000",
         "— 去掉 -static（由 lib/ 静态库链接决定），ldflags 用 -fPIE -pie\u0000",
-        "fix(ffmpeg): cross 目录补 strings/objcopy/cpp/ld（x264 configure 拼 $cross_prefix+tool）\u0000",
-        "linux-androideabi21\u0000"
+        "fix(ffmpeg): cross 目录补 strings/objcopy/cpp/ld（x264 configure 拼 $cross_prefix+tool）\u0000"
       ]
     }
   ],

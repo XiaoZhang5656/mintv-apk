@@ -1,8 +1,9 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-21 01:46",
+  "date": "2026-12-21 02:04",
   "changes": [
+    "kit（FfmpegCli 子进程执行器；LiveTranscoder/AndroidMediaTasks/StreamProbe 迁移；删 ffmpeg-kit 依赖）\u0000",
     "fix(ffmpeg): PKG_CONFIG_PATH 指向 prefix（找不到 x264）\u0000",
     "-extra-libs 的 -lpthread（Android bionic 无独立 libpthread）\u0000",
     "fix(ffmpeg): configure 失败时打印 ffbuild/config.log 尾部（定位 C compiler test 原因）\u0000",
@@ -11,14 +12,14 @@
     "linux-androideabi21\u0000",
     "prefix 符号链接目录），x264 交叉配置\u0000",
     "chore(relay): rebuild libmintvrelay.so",
-    "— MvRelay/RelayBridge + 设置项「内网源中继」+ 管理/添加弹窗 + 生命周期 + CI 拉 relay/ffmpeg\u0000",
-    "lpthread（bionic 没有独立 libpthread）\u0000"
+    "— MvRelay/RelayBridge + 设置项「内网源中继」+ 管理/添加弹窗 + 生命周期 + CI 拉 relay/ffmpeg\u0000"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-21 01:46",
+      "date": "2026-12-21 02:04",
       "changes": [
+        "kit（FfmpegCli 子进程执行器；LiveTranscoder/AndroidMediaTasks/StreamProbe 迁移；删 ffmpeg-kit 依赖）\u0000",
         "fix(ffmpeg): PKG_CONFIG_PATH 指向 prefix（找不到 x264）\u0000",
         "-extra-libs 的 -lpthread（Android bionic 无独立 libpthread）\u0000",
         "fix(ffmpeg): configure 失败时打印 ffbuild/config.log 尾部（定位 C compiler test 原因）\u0000",
@@ -27,8 +28,7 @@
         "linux-androideabi21\u0000",
         "prefix 符号链接目录），x264 交叉配置\u0000",
         "chore(relay): rebuild libmintvrelay.so",
-        "— MvRelay/RelayBridge + 设置项「内网源中继」+ 管理/添加弹窗 + 生命周期 + CI 拉 relay/ffmpeg\u0000",
-        "lpthread（bionic 没有独立 libpthread）\u0000"
+        "— MvRelay/RelayBridge + 设置项「内网源中继」+ 管理/添加弹窗 + 生命周期 + CI 拉 relay/ffmpeg\u0000"
       ]
     }
   ],

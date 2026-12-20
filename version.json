@@ -1,8 +1,9 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-21 03:33",
+  "date": "2026-12-21 04:00",
   "changes": [
+    "-pid（app uid 下返回空）+ 每次启动清空 files/log/*.log\u0000",
     "— GET /api/diag（JSON 显示版，截断）+ GET /api/diag/log（完整原文，保存版），去掉 full=1 模式开关\u0000",
     "— /api/diag?full=1 返回 files/log/*.log 原样拼接（不截断不排序），显示仍只给最后 1500 行\u0000",
     "chore(diag): NativeLogTap 上限 512KB → 10MB\u0000",
@@ -11,14 +12,14 @@
     "feat(relay): relayId 持久化（SharedPreferences → MvRelay.setRelayId，init 优先沿用）…",
     "fix(relay/ffmpeg): mvrelay_init 不再阻塞等隧道（后台线程起隧道，就绪后 kick 上报）…",
     "— relay 由服务端下发配置，用户不可见\u0000",
-    "kit（FfmpegCli 子进程执行器；LiveTranscoder/AndroidMediaTasks/StreamProbe 迁移；删 ffmpeg-kit 依赖）\u0000",
-    "fix(ffmpeg): PKG_CONFIG_PATH 指向 prefix（找不到 x264）\u0000"
+    "kit（FfmpegCli 子进程执行器；LiveTranscoder/AndroidMediaTasks/StreamProbe 迁移；删 ffmpeg-kit 依赖）\u0000"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-21 03:33",
+      "date": "2026-12-21 04:00",
       "changes": [
+        "-pid（app uid 下返回空）+ 每次启动清空 files/log/*.log\u0000",
         "— GET /api/diag（JSON 显示版，截断）+ GET /api/diag/log（完整原文，保存版），去掉 full=1 模式开关\u0000",
         "— /api/diag?full=1 返回 files/log/*.log 原样拼接（不截断不排序），显示仍只给最后 1500 行\u0000",
         "chore(diag): NativeLogTap 上限 512KB → 10MB\u0000",
@@ -27,8 +28,7 @@
         "feat(relay): relayId 持久化（SharedPreferences → MvRelay.setRelayId，init 优先沿用）…",
         "fix(relay/ffmpeg): mvrelay_init 不再阻塞等隧道（后台线程起隧道，就绪后 kick 上报）…",
         "— relay 由服务端下发配置，用户不可见\u0000",
-        "kit（FfmpegCli 子进程执行器；LiveTranscoder/AndroidMediaTasks/StreamProbe 迁移；删 ffmpeg-kit 依赖）\u0000",
-        "fix(ffmpeg): PKG_CONFIG_PATH 指向 prefix（找不到 x264）\u0000"
+        "kit（FfmpegCli 子进程执行器；LiveTranscoder/AndroidMediaTasks/StreamProbe 迁移；删 ffmpeg-kit 依赖）\u0000"
       ]
     }
   ],

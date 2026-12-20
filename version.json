@@ -1,8 +1,9 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-20 08:57",
+  "date": "2026-12-20 21:32",
   "changes": [
+    "内网源中继（ffmpeg 任务 + HTTP 命令接口 + cloudflared 隧道 + tracker 上报）\u0000",
     "chore(sdk): rebuild libmintvsdk.so",
     "feat(timeout): 超时参数配置化（服务端下发）+ /m3u8 总预算（按实测调：隧道读 20s，预算 12s）\u0000",
     "fix(sdk): /m3u8 重载 master 也走邻居 playlist 兜底（统一 master_peer_fallback）；tunnel 解析失败日志节流\u0000",
@@ -11,14 +12,14 @@
     "feat(p2p): playlist 共享兜底（/pub/<tok>/playlist）+ v6 host 剥方括号；tracker seq<0 不过窗口\u0000",
     "fix(p2p): 404 不算邻居失败、隧道读超时 90s→25s、blacklist 阈值用服务端 config（3 次/120s）\u0000",
     "fix(tunnel): watchdog 对 429 用独立退避（5s..600s + 抖动，成功后重置）\u0000",
-    "fix(tunnel): cloudflared 在 Android 无系统 CA（Go x509 找不到 /etc/ssl）→ 拼系统 CA bundle 传 SSL_CERT_FILE\u0000",
-    "fix(risk): quickScan 未命中路径 500ms 节流（热路径不再每次 syscall）\u0000"
+    "fix(tunnel): cloudflared 在 Android 无系统 CA（Go x509 找不到 /etc/ssl）→ 拼系统 CA bundle 传 SSL_CERT_FILE\u0000"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-20 08:57",
+      "date": "2026-12-20 21:32",
       "changes": [
+        "内网源中继（ffmpeg 任务 + HTTP 命令接口 + cloudflared 隧道 + tracker 上报）\u0000",
         "chore(sdk): rebuild libmintvsdk.so",
         "feat(timeout): 超时参数配置化（服务端下发）+ /m3u8 总预算（按实测调：隧道读 20s，预算 12s）\u0000",
         "fix(sdk): /m3u8 重载 master 也走邻居 playlist 兜底（统一 master_peer_fallback）；tunnel 解析失败日志节流\u0000",
@@ -27,8 +28,7 @@
         "feat(p2p): playlist 共享兜底（/pub/<tok>/playlist）+ v6 host 剥方括号；tracker seq<0 不过窗口\u0000",
         "fix(p2p): 404 不算邻居失败、隧道读超时 90s→25s、blacklist 阈值用服务端 config（3 次/120s）\u0000",
         "fix(tunnel): watchdog 对 429 用独立退避（5s..600s + 抖动，成功后重置）\u0000",
-        "fix(tunnel): cloudflared 在 Android 无系统 CA（Go x509 找不到 /etc/ssl）→ 拼系统 CA bundle 传 SSL_CERT_FILE\u0000",
-        "fix(risk): quickScan 未命中路径 500ms 节流（热路径不再每次 syscall）\u0000"
+        "fix(tunnel): cloudflared 在 Android 无系统 CA（Go x509 找不到 /etc/ssl）→ 拼系统 CA bundle 传 SSL_CERT_FILE\u0000"
       ]
     }
   ],

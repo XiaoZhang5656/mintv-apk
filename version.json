@@ -1,8 +1,9 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-21 02:04",
+  "date": "2026-12-21 02:28",
   "changes": [
+    "— relay 由服务端下发配置，用户不可见\u0000",
     "kit（FfmpegCli 子进程执行器；LiveTranscoder/AndroidMediaTasks/StreamProbe 迁移；删 ffmpeg-kit 依赖）\u0000",
     "fix(ffmpeg): PKG_CONFIG_PATH 指向 prefix（找不到 x264）\u0000",
     "-extra-libs 的 -lpthread（Android bionic 无独立 libpthread）\u0000",
@@ -11,14 +12,14 @@
     "fix(ffmpeg): cross 目录补 strings/objcopy/cpp/ld（x264 configure 拼 $cross_prefix+tool）\u0000",
     "linux-androideabi21\u0000",
     "prefix 符号链接目录），x264 交叉配置\u0000",
-    "chore(relay): rebuild libmintvrelay.so",
-    "— MvRelay/RelayBridge + 设置项「内网源中继」+ 管理/添加弹窗 + 生命周期 + CI 拉 relay/ffmpeg\u0000"
+    "chore(relay): rebuild libmintvrelay.so"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-21 02:04",
+      "date": "2026-12-21 02:28",
       "changes": [
+        "— relay 由服务端下发配置，用户不可见\u0000",
         "kit（FfmpegCli 子进程执行器；LiveTranscoder/AndroidMediaTasks/StreamProbe 迁移；删 ffmpeg-kit 依赖）\u0000",
         "fix(ffmpeg): PKG_CONFIG_PATH 指向 prefix（找不到 x264）\u0000",
         "-extra-libs 的 -lpthread（Android bionic 无独立 libpthread）\u0000",
@@ -27,8 +28,7 @@
         "fix(ffmpeg): cross 目录补 strings/objcopy/cpp/ld（x264 configure 拼 $cross_prefix+tool）\u0000",
         "linux-androideabi21\u0000",
         "prefix 符号链接目录），x264 交叉配置\u0000",
-        "chore(relay): rebuild libmintvrelay.so",
-        "— MvRelay/RelayBridge + 设置项「内网源中继」+ 管理/添加弹窗 + 生命周期 + CI 拉 relay/ffmpeg\u0000"
+        "chore(relay): rebuild libmintvrelay.so"
       ]
     }
   ],

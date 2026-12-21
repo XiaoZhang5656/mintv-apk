@@ -1,7 +1,7 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-21 18:40",
+  "date": "2026-12-21 19:06",
   "changes": [
     "fix: 回看探测 hostOf 剥掉 mintv 外壳，让加密线路探测请求正常发出\u0000",
     "chore(sdk): rebuild libmintvsdk.so",
@@ -17,7 +17,7 @@
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-21 18:40",
+      "date": "2026-12-21 19:06",
       "changes": [
         "fix: 回看探测 hostOf 剥掉 mintv 外壳，让加密线路探测请求正常发出\u0000",
         "chore(sdk): rebuild libmintvsdk.so",

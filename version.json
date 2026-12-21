@@ -1,32 +1,32 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-21 06:20",
+  "date": "2026-12-21 06:25",
   "changes": [
     "chore(relay): rebuild libmintvrelay.so",
+    "—tracker 代理按 隧道>v4>v6 逐个尝试；页面同时显示全部入口标签与地址）\u0000",
     "— tracker 服务器没有公网 IPv6（只有 link-local），设备只有 v6 时后台 /api/relay/proxy 连不上（下发中卡住）；改走隧道后 IPv4 可达\u0000",
     "chore(sdk): rebuild libmintvsdk.so",
     "— VLC 不认“variant 还是 master”，以前只反复请求第 2 层不往下走到 /seg\u0000",
     "X-STREAM-INF 递归拉 variant，深度≤4）—— 加密下发「地址 m3u8」后 master 嵌套(2 层)，VLC 只反复刷第二层不往下走 -> 没请求分片\u0000",
     "— 消除启动时首报 403 auth required\u0000",
     "tunnel): 合并隧道 —— relay 唯一外网入口，/pub/* 转发 SDK；SDK 加 mintv_set_external_tunnel（join tunnel=relayBase/pub/token）…",
-    "fix(relay): 身份在 MvRelay.init 前先 setIdentity（首报带 auth，消除启动时那次 403 auth required）\u0000",
-    "catch（APK 里旧版 relay so 缺该符号会抛 UnsatisfiedLinkError 打断 ensureInit → relay 不初始化、不上报）\u0000"
+    "fix(relay): 身份在 MvRelay.init 前先 setIdentity（首报带 auth，消除启动时那次 403 auth required）\u0000"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-21 06:20",
+      "date": "2026-12-21 06:25",
       "changes": [
         "chore(relay): rebuild libmintvrelay.so",
+        "—tracker 代理按 隧道>v4>v6 逐个尝试；页面同时显示全部入口标签与地址）\u0000",
         "— tracker 服务器没有公网 IPv6（只有 link-local），设备只有 v6 时后台 /api/relay/proxy 连不上（下发中卡住）；改走隧道后 IPv4 可达\u0000",
         "chore(sdk): rebuild libmintvsdk.so",
         "— VLC 不认“variant 还是 master”，以前只反复请求第 2 层不往下走到 /seg\u0000",
         "X-STREAM-INF 递归拉 variant，深度≤4）—— 加密下发「地址 m3u8」后 master 嵌套(2 层)，VLC 只反复刷第二层不往下走 -> 没请求分片\u0000",
         "— 消除启动时首报 403 auth required\u0000",
         "tunnel): 合并隧道 —— relay 唯一外网入口，/pub/* 转发 SDK；SDK 加 mintv_set_external_tunnel（join tunnel=relayBase/pub/token）…",
-        "fix(relay): 身份在 MvRelay.init 前先 setIdentity（首报带 auth，消除启动时那次 403 auth required）\u0000",
-        "catch（APK 里旧版 relay so 缺该符号会抛 UnsatisfiedLinkError 打断 ensureInit → relay 不初始化、不上报）\u0000"
+        "fix(relay): 身份在 MvRelay.init 前先 setIdentity（首报带 auth，消除启动时那次 403 auth required）\u0000"
       ]
     }
   ],

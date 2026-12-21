@@ -1,8 +1,9 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-21 04:31",
+  "date": "2026-12-21 12:46",
   "changes": [
+    "fix(relay): 身份在 MvRelay.init 前先 setIdentity（首报带 auth，消除启动时那次 403 auth required）\u0000",
     "chore(relay): rebuild libmintvrelay.so",
     "chore(sdk): rebuild libmintvsdk.so",
     "catch（APK 里旧版 relay so 缺该符号会抛 UnsatisfiedLinkError 打断 ensureInit → relay 不初始化、不上报）\u0000",
@@ -16,8 +17,9 @@
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-21 04:31",
+      "date": "2026-12-21 12:46",
       "changes": [
+        "fix(relay): 身份在 MvRelay.init 前先 setIdentity（首报带 auth，消除启动时那次 403 auth required）\u0000",
         "chore(relay): rebuild libmintvrelay.so",
         "chore(sdk): rebuild libmintvsdk.so",
         "catch（APK 里旧版 relay so 缺该符号会抛 UnsatisfiedLinkError 打断 ensureInit → relay 不初始化、不上报）\u0000",

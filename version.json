@@ -1,34 +1,32 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-21 11:58",
+  "date": "2026-12-21 04:24",
   "changes": [
-    "catch（APK 里旧版 relay so 缺该符号会抛 UnsatisfiedLinkError 打断 ensureInit → relay 不初始化、不上报）\u0000",
     "chore(sdk): rebuild libmintvsdk.so",
+    "catch（APK 里旧版 relay so 缺该符号会抛 UnsatisfiedLinkError 打断 ensureInit → relay 不初始化、不上报）\u0000",
     "chore(relay): rebuild libmintvrelay.so",
     "— util_set_log_file + util_log 文件 sink（MIUI 拦 App 读 logcat）；SDK nativeSetLogFile / relay mvrelay_set_log_file…",
     "-pid（app uid 下返回空）+ 每次启动清空 files/log/*.log\u0000",
     "— GET /api/diag（JSON 显示版，截断）+ GET /api/diag/log（完整原文，保存版），去掉 full=1 模式开关\u0000",
     "— /api/diag?full=1 返回 files/log/*.log 原样拼接（不截断不排序），显示仍只给最后 1500 行\u0000",
     "chore(diag): NativeLogTap 上限 512KB → 10MB\u0000",
-    "— 把 sdk/peer/tunnel/tracker/httpc/hole/relay 的 logcat 抄到 files/log/native.log，诊断页可看；App.onCreate 启动\u0000",
-    "feat(relay): relayId 持久化（SharedPreferences → MvRelay.setRelayId，init 优先沿用）…"
+    "— 把 sdk/peer/tunnel/tracker/httpc/hole/relay 的 logcat 抄到 files/log/native.log，诊断页可看；App.onCreate 启动\u0000"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-21 11:58",
+      "date": "2026-12-21 04:24",
       "changes": [
-        "catch（APK 里旧版 relay so 缺该符号会抛 UnsatisfiedLinkError 打断 ensureInit → relay 不初始化、不上报）\u0000",
         "chore(sdk): rebuild libmintvsdk.so",
+        "catch（APK 里旧版 relay so 缺该符号会抛 UnsatisfiedLinkError 打断 ensureInit → relay 不初始化、不上报）\u0000",
         "chore(relay): rebuild libmintvrelay.so",
         "— util_set_log_file + util_log 文件 sink（MIUI 拦 App 读 logcat）；SDK nativeSetLogFile / relay mvrelay_set_log_file…",
         "-pid（app uid 下返回空）+ 每次启动清空 files/log/*.log\u0000",
         "— GET /api/diag（JSON 显示版，截断）+ GET /api/diag/log（完整原文，保存版），去掉 full=1 模式开关\u0000",
         "— /api/diag?full=1 返回 files/log/*.log 原样拼接（不截断不排序），显示仍只给最后 1500 行\u0000",
         "chore(diag): NativeLogTap 上限 512KB → 10MB\u0000",
-        "— 把 sdk/peer/tunnel/tracker/httpc/hole/relay 的 logcat 抄到 files/log/native.log，诊断页可看；App.onCreate 启动\u0000",
-        "feat(relay): relayId 持久化（SharedPreferences → MvRelay.setRelayId，init 优先沿用）…"
+        "— 把 sdk/peer/tunnel/tracker/httpc/hole/relay 的 logcat 抄到 files/log/native.log，诊断页可看；App.onCreate 启动\u0000"
       ]
     }
   ],

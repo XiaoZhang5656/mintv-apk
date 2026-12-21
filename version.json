@@ -1,8 +1,9 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-21 19:06",
+  "date": "2026-12-21 19:29",
   "changes": [
+    "test: 回看链路端到端 Python 验收脚本\u0000",
     "fix: 回看探测 hostOf 剥掉 mintv 外壳，让加密线路探测请求正常发出\u0000",
     "chore(sdk): rebuild libmintvsdk.so",
     "chore(relay): rebuild libmintvrelay.so",
@@ -11,14 +12,14 @@
     "— 之前一次 429 后永不重试，一直报 127.0.0.1 本机地址\u0000",
     "— cloudflared 活着但 60 秒没有 Registered tunnel connection（TLS 握手一直 EOF）→ SIGKILL 走重启逻辑，换新域名重新上报（原来只在进程退出才重启…",
     "—tracker 代理按 隧道>v4>v6 逐个尝试；页面同时显示全部入口标签与地址）\u0000",
-    "— tracker 服务器没有公网 IPv6（只有 link-local），设备只有 v6 时后台 /api/relay/proxy 连不上（下发中卡住）；改走隧道后 IPv4 可达\u0000",
-    "— VLC 不认“variant 还是 master”，以前只反复请求第 2 层不往下走到 /seg\u0000"
+    "— tracker 服务器没有公网 IPv6（只有 link-local），设备只有 v6 时后台 /api/relay/proxy 连不上（下发中卡住）；改走隧道后 IPv4 可达\u0000"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-21 19:06",
+      "date": "2026-12-21 19:29",
       "changes": [
+        "test: 回看链路端到端 Python 验收脚本\u0000",
         "fix: 回看探测 hostOf 剥掉 mintv 外壳，让加密线路探测请求正常发出\u0000",
         "chore(sdk): rebuild libmintvsdk.so",
         "chore(relay): rebuild libmintvrelay.so",
@@ -27,8 +28,7 @@
         "— 之前一次 429 后永不重试，一直报 127.0.0.1 本机地址\u0000",
         "— cloudflared 活着但 60 秒没有 Registered tunnel connection（TLS 握手一直 EOF）→ SIGKILL 走重启逻辑，换新域名重新上报（原来只在进程退出才重启…",
         "—tracker 代理按 隧道>v4>v6 逐个尝试；页面同时显示全部入口标签与地址）\u0000",
-        "— tracker 服务器没有公网 IPv6（只有 link-local），设备只有 v6 时后台 /api/relay/proxy 连不上（下发中卡住）；改走隧道后 IPv4 可达\u0000",
-        "— VLC 不认“variant 还是 master”，以前只反复请求第 2 层不往下走到 /seg\u0000"
+        "— tracker 服务器没有公网 IPv6（只有 link-local），设备只有 v6 时后台 /api/relay/proxy 连不上（下发中卡住）；改走隧道后 IPv4 可达\u0000"
       ]
     }
   ],

@@ -1,26 +1,26 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-21 05:08",
+  "date": "2026-12-21 05:24",
   "changes": [
-    "chore(sdk): rebuild libmintvsdk.so",
     "chore(relay): rebuild libmintvrelay.so",
+    "— 消除启动时首报 403 auth required\u0000",
+    "chore(sdk): rebuild libmintvsdk.so",
     "tunnel): 合并隧道 —— relay 唯一外网入口，/pub/* 转发 SDK；SDK 加 mintv_set_external_tunnel（join tunnel=relayBase/pub/token）…",
     "fix(relay): 身份在 MvRelay.init 前先 setIdentity（首报带 auth，消除启动时那次 403 auth required）\u0000",
-    "catch（APK 里旧版 relay so 缺该符号会抛 UnsatisfiedLinkError 打断 ensureInit → relay 不初始化、不上报）\u0000",
-    "— util_set_log_file + util_log 文件 sink（MIUI 拦 App 读 logcat）；SDK nativeSetLogFile / relay mvrelay_set_log_file…"
+    "catch（APK 里旧版 relay so 缺该符号会抛 UnsatisfiedLinkError 打断 ensureInit → relay 不初始化、不上报）\u0000"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-21 05:08",
+      "date": "2026-12-21 05:24",
       "changes": [
-        "chore(sdk): rebuild libmintvsdk.so",
         "chore(relay): rebuild libmintvrelay.so",
+        "— 消除启动时首报 403 auth required\u0000",
+        "chore(sdk): rebuild libmintvsdk.so",
         "tunnel): 合并隧道 —— relay 唯一外网入口，/pub/* 转发 SDK；SDK 加 mintv_set_external_tunnel（join tunnel=relayBase/pub/token）…",
         "fix(relay): 身份在 MvRelay.init 前先 setIdentity（首报带 auth，消除启动时那次 403 auth required）\u0000",
-        "catch（APK 里旧版 relay so 缺该符号会抛 UnsatisfiedLinkError 打断 ensureInit → relay 不初始化、不上报）\u0000",
-        "— util_set_log_file + util_log 文件 sink（MIUI 拦 App 读 logcat）；SDK nativeSetLogFile / relay mvrelay_set_log_file…"
+        "catch（APK 里旧版 relay so 缺该符号会抛 UnsatisfiedLinkError 打断 ensureInit → relay 不初始化、不上报）\u0000"
       ]
     }
   ],

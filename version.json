@@ -1,9 +1,10 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-22 05:00",
+  "date": "2026-12-22 12:55",
   "changes": [
     "chore(sdk): rebuild libmintvsdk.so",
+    "fix: stop SDK self tunnel when relay external tunnel takes over (single tunnel)\u0000",
     "chore(relay): rebuild libmintvrelay.so",
     "hand buf in wait_url; log 429 flag for verification\u0000",
     "fix: detect 429 in wait_url loop (cloudflared hangs without exiting), kill + long backoff\u0000",
@@ -11,15 +12,15 @@
     "fix: catchup SP rename + retry on fail + fetchOk full ciphertext + native g1 v2\u0000",
     "fix: fetchOk read full ciphertext (no Range) for HMAC + real javac in verify\u0000",
     "fix: m3u8 decrypt g1 align v2 M3U2+HMAC (no legacy compat)\u0000",
-    "test: 回看链路端到端 Python 验收脚本\u0000",
-    "fix: 回看探测 hostOf 剥掉 mintv 外壳，让加密线路探测请求正常发出\u0000"
+    "test: 回看链路端到端 Python 验收脚本\u0000"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-22 05:00",
+      "date": "2026-12-22 12:55",
       "changes": [
         "chore(sdk): rebuild libmintvsdk.so",
+        "fix: stop SDK self tunnel when relay external tunnel takes over (single tunnel)\u0000",
         "chore(relay): rebuild libmintvrelay.so",
         "hand buf in wait_url; log 429 flag for verification\u0000",
         "fix: detect 429 in wait_url loop (cloudflared hangs without exiting), kill + long backoff\u0000",
@@ -27,8 +28,7 @@
         "fix: catchup SP rename + retry on fail + fetchOk full ciphertext + native g1 v2\u0000",
         "fix: fetchOk read full ciphertext (no Range) for HMAC + real javac in verify\u0000",
         "fix: m3u8 decrypt g1 align v2 M3U2+HMAC (no legacy compat)\u0000",
-        "test: 回看链路端到端 Python 验收脚本\u0000",
-        "fix: 回看探测 hostOf 剥掉 mintv 外壳，让加密线路探测请求正常发出\u0000"
+        "test: 回看链路端到端 Python 验收脚本\u0000"
       ]
     }
   ],

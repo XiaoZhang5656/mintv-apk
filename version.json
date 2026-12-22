@@ -1,34 +1,34 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-22 04:27",
+  "date": "2026-12-22 04:44",
   "changes": [
     "chore(sdk): rebuild libmintvsdk.so",
     "chore(relay): rebuild libmintvrelay.so",
+    "fix: detect 429 in wait_url loop (cloudflared hangs without exiting), kill + long backoff\u0000",
     "fix: join drain thread before 429 detection in cloudflared watchdog\u0000",
     "fix: catchup SP rename + retry on fail + fetchOk full ciphertext + native g1 v2\u0000",
     "fix: fetchOk read full ciphertext (no Range) for HMAC + real javac in verify\u0000",
     "fix: m3u8 decrypt g1 align v2 M3U2+HMAC (no legacy compat)\u0000",
     "test: 回看链路端到端 Python 验收脚本\u0000",
     "fix: 回看探测 hostOf 剥掉 mintv 外壳，让加密线路探测请求正常发出\u0000",
-    "— 服务端 headers 加密进 /p/<enc> 明文、时移参数插在 # 之前（appendShiftQuery）…",
-    "feat(catchup): 回看时移透传（服务端 /p/<enc> + /api/p/live.m3u8）+ 客户端 CatchupProbe strip/解密探测/withShift 正确插在 #k=v 前…"
+    "— 服务端 headers 加密进 /p/<enc> 明文、时移参数插在 # 之前（appendShiftQuery）…"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-22 04:27",
+      "date": "2026-12-22 04:44",
       "changes": [
         "chore(sdk): rebuild libmintvsdk.so",
         "chore(relay): rebuild libmintvrelay.so",
+        "fix: detect 429 in wait_url loop (cloudflared hangs without exiting), kill + long backoff\u0000",
         "fix: join drain thread before 429 detection in cloudflared watchdog\u0000",
         "fix: catchup SP rename + retry on fail + fetchOk full ciphertext + native g1 v2\u0000",
         "fix: fetchOk read full ciphertext (no Range) for HMAC + real javac in verify\u0000",
         "fix: m3u8 decrypt g1 align v2 M3U2+HMAC (no legacy compat)\u0000",
         "test: 回看链路端到端 Python 验收脚本\u0000",
         "fix: 回看探测 hostOf 剥掉 mintv 外壳，让加密线路探测请求正常发出\u0000",
-        "— 服务端 headers 加密进 /p/<enc> 明文、时移参数插在 # 之前（appendShiftQuery）…",
-        "feat(catchup): 回看时移透传（服务端 /p/<enc> + /api/p/live.m3u8）+ 客户端 CatchupProbe strip/解密探测/withShift 正确插在 #k=v 前…"
+        "— 服务端 headers 加密进 /p/<enc> 明文、时移参数插在 # 之前（appendShiftQuery）…"
       ]
     }
   ],

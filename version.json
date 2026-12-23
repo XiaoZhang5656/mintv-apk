@@ -1,22 +1,22 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-23 10:45",
+  "date": "2026-12-23 19:12",
   "changes": [
+    "fix: 隧道仅由 relay 单条管理，过滤 loopback 上报\u0000",
     "chore(sdk): rebuild libmintvsdk.so",
     "feat(p2p): 双向打洞（tracker punchQ + client punch 消费/echo）\u0000",
-    "chore(relay): rebuild libmintvrelay.so",
-    "fix: 隧道仅由 relay 单条管理，过滤 loopback 上报\u0000"
+    "chore(relay): rebuild libmintvrelay.so"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-23 10:45",
+      "date": "2026-12-23 19:12",
       "changes": [
+        "fix: 隧道仅由 relay 单条管理，过滤 loopback 上报\u0000",
         "chore(sdk): rebuild libmintvsdk.so",
         "feat(p2p): 双向打洞（tracker punchQ + client punch 消费/echo）\u0000",
-        "chore(relay): rebuild libmintvrelay.so",
-        "fix: 隧道仅由 relay 单条管理，过滤 loopback 上报\u0000"
+        "chore(relay): rebuild libmintvrelay.so"
       ]
     }
   ],

@@ -1,7 +1,7 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-23 16:24",
+  "date": "2026-12-23 17:18",
   "changes": [
     "chore(sdk): rebuild libmintvsdk.so",
     "feat(p2p): 双向打洞（tracker punchQ + client punch 消费/echo）\u0000",
@@ -10,7 +10,7 @@
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-23 16:24",
+      "date": "2026-12-23 17:18",
       "changes": [
         "chore(sdk): rebuild libmintvsdk.so",
         "feat(p2p): 双向打洞（tracker punchQ + client punch 消费/echo）\u0000",

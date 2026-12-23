@@ -1,26 +1,22 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-23 06:46",
+  "date": "2026-12-23 07:22",
   "changes": [
     "chore(sdk): rebuild libmintvsdk.so",
-    "fix: 隧道仅由 relay 单条管理，过滤 loopback 上报\u0000",
     "chore(relay): rebuild libmintvrelay.so",
-    "fix: tunnel stop epoch guard (no resurrect), cloudflared PDEATHSIG (no orphan), tls errno passthrough, revert…",
-    "fix: stop SDK self tunnel when relay external tunnel takes over (single tunnel)\u0000",
-    "hand buf in wait_url; log 429 flag for verification\u0000"
+    "fix: 隧道仅由 relay 单条管理，过滤 loopback 上报\u0000",
+    "fix: tunnel stop epoch guard (no resurrect), cloudflared PDEATHSIG (no orphan), tls errno passthrough, revert…"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-23 06:46",
+      "date": "2026-12-23 07:22",
       "changes": [
         "chore(sdk): rebuild libmintvsdk.so",
-        "fix: 隧道仅由 relay 单条管理，过滤 loopback 上报\u0000",
         "chore(relay): rebuild libmintvrelay.so",
-        "fix: tunnel stop epoch guard (no resurrect), cloudflared PDEATHSIG (no orphan), tls errno passthrough, revert…",
-        "fix: stop SDK self tunnel when relay external tunnel takes over (single tunnel)\u0000",
-        "hand buf in wait_url; log 429 flag for verification\u0000"
+        "fix: 隧道仅由 relay 单条管理，过滤 loopback 上报\u0000",
+        "fix: tunnel stop epoch guard (no resurrect), cloudflared PDEATHSIG (no orphan), tls errno passthrough, revert…"
       ]
     }
   ],

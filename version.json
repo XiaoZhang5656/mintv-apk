@@ -1,8 +1,9 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-22 13:26",
+  "date": "2026-12-23 12:50",
   "changes": [
+    "fix: 隧道仅由 relay 单条管理，过滤 loopback 上报\u0000",
     "chore(sdk): rebuild libmintvsdk.so",
     "chore(relay): rebuild libmintvrelay.so",
     "fix: tunnel stop epoch guard (no resurrect), cloudflared PDEATHSIG (no orphan), tls errno passthrough, revert…",
@@ -11,14 +12,14 @@
     "fix: detect 429 in wait_url loop (cloudflared hangs without exiting), kill + long backoff\u0000",
     "fix: join drain thread before 429 detection in cloudflared watchdog\u0000",
     "fix: catchup SP rename + retry on fail + fetchOk full ciphertext + native g1 v2\u0000",
-    "fix: fetchOk read full ciphertext (no Range) for HMAC + real javac in verify\u0000",
-    "fix: m3u8 decrypt g1 align v2 M3U2+HMAC (no legacy compat)\u0000"
+    "fix: fetchOk read full ciphertext (no Range) for HMAC + real javac in verify\u0000"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-22 13:26",
+      "date": "2026-12-23 12:50",
       "changes": [
+        "fix: 隧道仅由 relay 单条管理，过滤 loopback 上报\u0000",
         "chore(sdk): rebuild libmintvsdk.so",
         "chore(relay): rebuild libmintvrelay.so",
         "fix: tunnel stop epoch guard (no resurrect), cloudflared PDEATHSIG (no orphan), tls errno passthrough, revert…",
@@ -27,8 +28,7 @@
         "fix: detect 429 in wait_url loop (cloudflared hangs without exiting), kill + long backoff\u0000",
         "fix: join drain thread before 429 detection in cloudflared watchdog\u0000",
         "fix: catchup SP rename + retry on fail + fetchOk full ciphertext + native g1 v2\u0000",
-        "fix: fetchOk read full ciphertext (no Range) for HMAC + real javac in verify\u0000",
-        "fix: m3u8 decrypt g1 align v2 M3U2+HMAC (no legacy compat)\u0000"
+        "fix: fetchOk read full ciphertext (no Range) for HMAC + real javac in verify\u0000"
       ]
     }
   ],

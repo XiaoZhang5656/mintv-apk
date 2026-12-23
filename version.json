@@ -1,7 +1,7 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-23 05:19",
+  "date": "2026-12-23 06:09",
   "changes": [
     "chore(sdk): rebuild libmintvsdk.so",
     "chore(relay): rebuild libmintvrelay.so",
@@ -9,13 +9,12 @@
     "fix: tunnel stop epoch guard (no resurrect), cloudflared PDEATHSIG (no orphan), tls errno passthrough, revert…",
     "fix: stop SDK self tunnel when relay external tunnel takes over (single tunnel)\u0000",
     "hand buf in wait_url; log 429 flag for verification\u0000",
-    "fix: detect 429 in wait_url loop (cloudflared hangs without exiting), kill + long backoff\u0000",
-    "fix: join drain thread before 429 detection in cloudflared watchdog\u0000"
+    "fix: detect 429 in wait_url loop (cloudflared hangs without exiting), kill + long backoff\u0000"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-23 05:19",
+      "date": "2026-12-23 06:09",
       "changes": [
         "chore(sdk): rebuild libmintvsdk.so",
         "chore(relay): rebuild libmintvrelay.so",
@@ -23,8 +22,7 @@
         "fix: tunnel stop epoch guard (no resurrect), cloudflared PDEATHSIG (no orphan), tls errno passthrough, revert…",
         "fix: stop SDK self tunnel when relay external tunnel takes over (single tunnel)\u0000",
         "hand buf in wait_url; log 429 flag for verification\u0000",
-        "fix: detect 429 in wait_url loop (cloudflared hangs without exiting), kill + long backoff\u0000",
-        "fix: join drain thread before 429 detection in cloudflared watchdog\u0000"
+        "fix: detect 429 in wait_url loop (cloudflared hangs without exiting), kill + long backoff\u0000"
       ]
     }
   ],

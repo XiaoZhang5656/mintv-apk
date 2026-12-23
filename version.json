@@ -1,19 +1,19 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-23 17:57",
+  "date": "2026-12-24 02:10",
   "changes": [
-    "chore(sdk): rebuild libmintvsdk.so",
     "feat(p2p): 双向打洞（tracker punchQ + client punch 消费/echo）\u0000",
+    "chore(sdk): rebuild libmintvsdk.so",
     "chore(relay): rebuild libmintvrelay.so"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-23 17:57",
+      "date": "2026-12-24 02:10",
       "changes": [
-        "chore(sdk): rebuild libmintvsdk.so",
         "feat(p2p): 双向打洞（tracker punchQ + client punch 消费/echo）\u0000",
+        "chore(sdk): rebuild libmintvsdk.so",
         "chore(relay): rebuild libmintvrelay.so"
       ]
     }

@@ -1,8 +1,9 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-23 19:44",
+  "date": "2026-12-26 22:13",
   "changes": [
+    "fix(render): TextureView listener 恢复+视口尺寸同步（后台/小窗/分屏偏左）; 隧道不因 base 抖动自停\u0000",
     "chore(sdk): rebuild libmintvsdk.so",
     "feat(p2p): 双向打洞（tracker punchQ + client punch 消费/echo）\u0000",
     "chore(relay): rebuild libmintvrelay.so"
@@ -10,8 +11,9 @@
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-23 19:44",
+      "date": "2026-12-26 22:13",
       "changes": [
+        "fix(render): TextureView listener 恢复+视口尺寸同步（后台/小窗/分屏偏左）; 隧道不因 base 抖动自停\u0000",
         "chore(sdk): rebuild libmintvsdk.so",
         "feat(p2p): 双向打洞（tracker punchQ + client punch 消费/echo）\u0000",
         "chore(relay): rebuild libmintvrelay.so"

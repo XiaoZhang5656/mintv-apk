@@ -1,28 +1,30 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-30 22:14",
+  "date": "2026-12-30 14:41",
   "changes": [
+    "chore(sdk): rebuild libmintvsdk.so",
+    "chore(relay): rebuild libmintvrelay.so",
+    "fix(httpc): Host 头按 RFC 7230 带非默认端口（与 VLC/curl 一致）\u0000",
     "feat(log): 直连(非SDK)路径补 HTTP 请求/首帧/错误 落盘日志\u0000",
     "fix(render): VLC 尺寸变化强制重建 vout（detach→setWindowSize→attachViews）+ 切输出面先 detach\u0000",
     "fix(render): 4.4 盒子画面偏左/只占一角：VLC 视口用 View 实际尺寸而非 SurfaceTexture 回调尺寸\u0000",
     "fix(render): TextureView listener 恢复+视口尺寸同步（后台/小窗/分屏偏左）; 隧道不因 base 抖动自停\u0000",
-    "chore(sdk): rebuild libmintvsdk.so",
-    "feat(p2p): 双向打洞（tracker punchQ + client punch 消费/echo）\u0000",
-    "chore(relay): rebuild libmintvrelay.so"
+    "feat(p2p): 双向打洞（tracker punchQ + client punch 消费/echo）\u0000"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-30 22:14",
+      "date": "2026-12-30 14:41",
       "changes": [
+        "chore(sdk): rebuild libmintvsdk.so",
+        "chore(relay): rebuild libmintvrelay.so",
+        "fix(httpc): Host 头按 RFC 7230 带非默认端口（与 VLC/curl 一致）\u0000",
         "feat(log): 直连(非SDK)路径补 HTTP 请求/首帧/错误 落盘日志\u0000",
         "fix(render): VLC 尺寸变化强制重建 vout（detach→setWindowSize→attachViews）+ 切输出面先 detach\u0000",
         "fix(render): 4.4 盒子画面偏左/只占一角：VLC 视口用 View 实际尺寸而非 SurfaceTexture 回调尺寸\u0000",
         "fix(render): TextureView listener 恢复+视口尺寸同步（后台/小窗/分屏偏左）; 隧道不因 base 抖动自停\u0000",
-        "chore(sdk): rebuild libmintvsdk.so",
-        "feat(p2p): 双向打洞（tracker punchQ + client punch 消费/echo）\u0000",
-        "chore(relay): rebuild libmintvrelay.so"
+        "feat(p2p): 双向打洞（tracker punchQ + client punch 消费/echo）\u0000"
       ]
     }
   ],

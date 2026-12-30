@@ -1,8 +1,9 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-31 00:24",
+  "date": "2026-12-31 00:32",
   "changes": [
+    "feat(diag): /diag.html 不再整表刷新（未贴底时挂起，贴底才增量追加）；IJK 失败落盘到日志\u0000",
     "fix(ijk): 界面只显示播放失败，what/url 写进 logcat\u0000",
     "10000；headers 走 :headers 选项；错误信息带 url\u0000",
     "feat(player): 换 IJK 内核（FFmpeg 软解，4.4 上 HEVC 不再半屏）；移除无画面自动切软解\u0000",
@@ -11,14 +12,14 @@
     "fix(httpc): 默认 UA 改成 ffmpeg 同款 Lavf/61.1.100（内置 ffmpeg 7.0.2 的 libavformat 版本）\u0000",
     "fix(httpc): Host 头按 RFC 7230 带非默认端口（与 VLC/curl 一致）\u0000",
     "feat(log): 直连(非SDK)路径补 HTTP 请求/首帧/错误 落盘日志\u0000",
-    "fix(render): VLC 尺寸变化强制重建 vout（detach→setWindowSize→attachViews）+ 切输出面先 detach\u0000",
-    "fix(render): 4.4 盒子画面偏左/只占一角：VLC 视口用 View 实际尺寸而非 SurfaceTexture 回调尺寸\u0000"
+    "fix(render): VLC 尺寸变化强制重建 vout（detach→setWindowSize→attachViews）+ 切输出面先 detach\u0000"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-31 00:24",
+      "date": "2026-12-31 00:32",
       "changes": [
+        "feat(diag): /diag.html 不再整表刷新（未贴底时挂起，贴底才增量追加）；IJK 失败落盘到日志\u0000",
         "fix(ijk): 界面只显示播放失败，what/url 写进 logcat\u0000",
         "10000；headers 走 :headers 选项；错误信息带 url\u0000",
         "feat(player): 换 IJK 内核（FFmpeg 软解，4.4 上 HEVC 不再半屏）；移除无画面自动切软解\u0000",
@@ -27,8 +28,7 @@
         "fix(httpc): 默认 UA 改成 ffmpeg 同款 Lavf/61.1.100（内置 ffmpeg 7.0.2 的 libavformat 版本）\u0000",
         "fix(httpc): Host 头按 RFC 7230 带非默认端口（与 VLC/curl 一致）\u0000",
         "feat(log): 直连(非SDK)路径补 HTTP 请求/首帧/错误 落盘日志\u0000",
-        "fix(render): VLC 尺寸变化强制重建 vout（detach→setWindowSize→attachViews）+ 切输出面先 detach\u0000",
-        "fix(render): 4.4 盒子画面偏左/只占一角：VLC 视口用 View 实际尺寸而非 SurfaceTexture 回调尺寸\u0000"
+        "fix(render): VLC 尺寸变化强制重建 vout（detach→setWindowSize→attachViews）+ 切输出面先 detach\u0000"
       ]
     }
   ],

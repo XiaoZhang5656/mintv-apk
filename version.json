@@ -1,8 +1,9 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-30 14:50",
+  "date": "2026-12-30 23:52",
   "changes": [
+    "feat(player): 换 IJK 内核（FFmpeg 软解，4.4 上 HEVC 不再半屏）；移除无画面自动切软解\u0000",
     "chore(sdk): rebuild libmintvsdk.so",
     "chore(relay): rebuild libmintvrelay.so",
     "fix(httpc): 默认 UA 改成 ffmpeg 同款 Lavf/61.1.100（内置 ffmpeg 7.0.2 的 libavformat 版本）\u0000",
@@ -16,8 +17,9 @@
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-30 14:50",
+      "date": "2026-12-30 23:52",
       "changes": [
+        "feat(player): 换 IJK 内核（FFmpeg 软解，4.4 上 HEVC 不再半屏）；移除无画面自动切软解\u0000",
         "chore(sdk): rebuild libmintvsdk.so",
         "chore(relay): rebuild libmintvrelay.so",
         "fix(httpc): 默认 UA 改成 ffmpeg 同款 Lavf/61.1.100（内置 ffmpeg 7.0.2 的 libavformat 版本）\u0000",

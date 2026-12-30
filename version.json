@@ -1,8 +1,9 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2026-12-31 00:32",
+  "date": "2026-12-31 01:53",
   "changes": [
+    "— TextureView 换 Surface 后重新绑定，新 Surface 需 release 旧的\u0000",
     "feat(diag): /diag.html 不再整表刷新（未贴底时挂起，贴底才增量追加）；IJK 失败落盘到日志\u0000",
     "fix(ijk): 界面只显示播放失败，what/url 写进 logcat\u0000",
     "10000；headers 走 :headers 选项；错误信息带 url\u0000",
@@ -11,14 +12,14 @@
     "chore(relay): rebuild libmintvrelay.so",
     "fix(httpc): 默认 UA 改成 ffmpeg 同款 Lavf/61.1.100（内置 ffmpeg 7.0.2 的 libavformat 版本）\u0000",
     "fix(httpc): Host 头按 RFC 7230 带非默认端口（与 VLC/curl 一致）\u0000",
-    "feat(log): 直连(非SDK)路径补 HTTP 请求/首帧/错误 落盘日志\u0000",
-    "fix(render): VLC 尺寸变化强制重建 vout（detach→setWindowSize→attachViews）+ 切输出面先 detach\u0000"
+    "feat(log): 直连(非SDK)路径补 HTTP 请求/首帧/错误 落盘日志\u0000"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2026-12-31 00:32",
+      "date": "2026-12-31 01:53",
       "changes": [
+        "— TextureView 换 Surface 后重新绑定，新 Surface 需 release 旧的\u0000",
         "feat(diag): /diag.html 不再整表刷新（未贴底时挂起，贴底才增量追加）；IJK 失败落盘到日志\u0000",
         "fix(ijk): 界面只显示播放失败，what/url 写进 logcat\u0000",
         "10000；headers 走 :headers 选项；错误信息带 url\u0000",
@@ -27,8 +28,7 @@
         "chore(relay): rebuild libmintvrelay.so",
         "fix(httpc): 默认 UA 改成 ffmpeg 同款 Lavf/61.1.100（内置 ffmpeg 7.0.2 的 libavformat 版本）\u0000",
         "fix(httpc): Host 头按 RFC 7230 带非默认端口（与 VLC/curl 一致）\u0000",
-        "feat(log): 直连(非SDK)路径补 HTTP 请求/首帧/错误 落盘日志\u0000",
-        "fix(render): VLC 尺寸变化强制重建 vout（detach→setWindowSize→attachViews）+ 切输出面先 detach\u0000"
+        "feat(log): 直连(非SDK)路径补 HTTP 请求/首帧/错误 落盘日志\u0000"
       ]
     }
   ],

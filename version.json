@@ -1,8 +1,9 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2027-01-02 02:05",
+  "date": "2027-01-02 02:13",
   "changes": [
+    "v1 的 libijkwdzffmpeg.so 覆盖 AAR 旧 ffmpeg（带 mp2/ac3 解码器）\u0000",
     "fix(ijkffmpeg): application.c 用绝对路径（cwd 已 cd 到 ffmpeg 源码目录）\u0000",
     "fix(ijkffmpeg): 编入 ijk 的 av_application_* 补丁（application.c/h）\u0000",
     "fix(ijkffmpeg): 链接带 compat/*.o（avpriv_strtod）+ 开 mlp 解码器（mlpdsp_init_arm）\u0000",
@@ -11,14 +12,14 @@
     "kit 残留 so；APK 预计 -27MB\u0000",
     "fix(4.4): NotifyBar 淡出后 GONE 并复位 alpha（4.4 上 alpha=0 视图仍可能残留一层）\u0000",
     "fix(4.4): 淡出后 scrim 残留阴影；按键不再把已隐藏的菜单层 alpha 调回(换台误弹菜单)\u0000",
-    "fix(osd): 源 x/y chip 常驻不再被宽度裁剪砍掉；删除分类名标签\u0000",
-    "— 实现 pausedByUser 状态与真 pause/resume\u0000"
+    "fix(osd): 源 x/y chip 常驻不再被宽度裁剪砍掉；删除分类名标签\u0000"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2027-01-02 02:05",
+      "date": "2027-01-02 02:13",
       "changes": [
+        "v1 的 libijkwdzffmpeg.so 覆盖 AAR 旧 ffmpeg（带 mp2/ac3 解码器）\u0000",
         "fix(ijkffmpeg): application.c 用绝对路径（cwd 已 cd 到 ffmpeg 源码目录）\u0000",
         "fix(ijkffmpeg): 编入 ijk 的 av_application_* 补丁（application.c/h）\u0000",
         "fix(ijkffmpeg): 链接带 compat/*.o（avpriv_strtod）+ 开 mlp 解码器（mlpdsp_init_arm）\u0000",
@@ -27,8 +28,7 @@
         "kit 残留 so；APK 预计 -27MB\u0000",
         "fix(4.4): NotifyBar 淡出后 GONE 并复位 alpha（4.4 上 alpha=0 视图仍可能残留一层）\u0000",
         "fix(4.4): 淡出后 scrim 残留阴影；按键不再把已隐藏的菜单层 alpha 调回(换台误弹菜单)\u0000",
-        "fix(osd): 源 x/y chip 常驻不再被宽度裁剪砍掉；删除分类名标签\u0000",
-        "— 实现 pausedByUser 状态与真 pause/resume\u0000"
+        "fix(osd): 源 x/y chip 常驻不再被宽度裁剪砍掉；删除分类名标签\u0000"
       ]
     }
   ],

@@ -1,8 +1,9 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2027-01-02 02:43",
+  "date": "2027-01-02 02:56",
   "changes": [
+    "fix(ui): 播放失败只在顶部通知条显示，去掉 OSD 底部重复的「播放失败」状态行\u0000",
     "fix(ijkffmpeg): 编入 libavformat/ijkutils.c（ijkav_register_* 符号）+ 开 async 协议\u0000",
     "v1 的 libijkwdzffmpeg.so 覆盖 AAR 旧 ffmpeg（带 mp2/ac3 解码器）\u0000",
     "fix(ijkffmpeg): application.c 用绝对路径（cwd 已 cd 到 ffmpeg 源码目录）\u0000",
@@ -11,14 +12,14 @@
     "feat(ijk): CI 重编 libijkwdzffmpeg.so（ffmpeg 4.0.5 + mp2/mp1/ac3/eac3/dca/opus/vorbis/wma 等解码器）\u0000",
     "— surface 回调早于 playerManager 时不再 NPE 丢链，+500ms 补一次 restore\u0000",
     "kit 残留 so；APK 预计 -27MB\u0000",
-    "fix(4.4): NotifyBar 淡出后 GONE 并复位 alpha（4.4 上 alpha=0 视图仍可能残留一层）\u0000",
-    "fix(4.4): 淡出后 scrim 残留阴影；按键不再把已隐藏的菜单层 alpha 调回(换台误弹菜单)\u0000"
+    "fix(4.4): NotifyBar 淡出后 GONE 并复位 alpha（4.4 上 alpha=0 视图仍可能残留一层）\u0000"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2027-01-02 02:43",
+      "date": "2027-01-02 02:56",
       "changes": [
+        "fix(ui): 播放失败只在顶部通知条显示，去掉 OSD 底部重复的「播放失败」状态行\u0000",
         "fix(ijkffmpeg): 编入 libavformat/ijkutils.c（ijkav_register_* 符号）+ 开 async 协议\u0000",
         "v1 的 libijkwdzffmpeg.so 覆盖 AAR 旧 ffmpeg（带 mp2/ac3 解码器）\u0000",
         "fix(ijkffmpeg): application.c 用绝对路径（cwd 已 cd 到 ffmpeg 源码目录）\u0000",
@@ -27,8 +28,7 @@
         "feat(ijk): CI 重编 libijkwdzffmpeg.so（ffmpeg 4.0.5 + mp2/mp1/ac3/eac3/dca/opus/vorbis/wma 等解码器）\u0000",
         "— surface 回调早于 playerManager 时不再 NPE 丢链，+500ms 补一次 restore\u0000",
         "kit 残留 so；APK 预计 -27MB\u0000",
-        "fix(4.4): NotifyBar 淡出后 GONE 并复位 alpha（4.4 上 alpha=0 视图仍可能残留一层）\u0000",
-        "fix(4.4): 淡出后 scrim 残留阴影；按键不再把已隐藏的菜单层 alpha 调回(换台误弹菜单)\u0000"
+        "fix(4.4): NotifyBar 淡出后 GONE 并复位 alpha（4.4 上 alpha=0 视图仍可能残留一层）\u0000"
       ]
     }
   ],

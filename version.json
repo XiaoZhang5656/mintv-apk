@@ -1,8 +1,9 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2027-01-02 01:33",
+  "date": "2027-01-02 01:53",
   "changes": [
+    "fix(ijkffmpeg): 编入 ijk 的 av_application_* 补丁（application.c/h）\u0000",
     "fix(ijkffmpeg): 链接带 compat/*.o（avpriv_strtod）+ 开 mlp 解码器（mlpdsp_init_arm）\u0000",
     "feat(ijk): CI 重编 libijkwdzffmpeg.so（ffmpeg 4.0.5 + mp2/mp1/ac3/eac3/dca/opus/vorbis/wma 等解码器）\u0000",
     "— surface 回调早于 playerManager 时不再 NPE 丢链，+500ms 补一次 restore\u0000",
@@ -11,14 +12,14 @@
     "fix(4.4): 淡出后 scrim 残留阴影；按键不再把已隐藏的菜单层 alpha 调回(换台误弹菜单)\u0000",
     "fix(osd): 源 x/y chip 常驻不再被宽度裁剪砍掉；删除分类名标签\u0000",
     "— 实现 pausedByUser 状态与真 pause/resume\u0000",
-    "— TextureView 换 Surface 后重新绑定，新 Surface 需 release 旧的\u0000",
-    "feat(diag): /diag.html 不再整表刷新（未贴底时挂起，贴底才增量追加）；IJK 失败落盘到日志\u0000"
+    "— TextureView 换 Surface 后重新绑定，新 Surface 需 release 旧的\u0000"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2027-01-02 01:33",
+      "date": "2027-01-02 01:53",
       "changes": [
+        "fix(ijkffmpeg): 编入 ijk 的 av_application_* 补丁（application.c/h）\u0000",
         "fix(ijkffmpeg): 链接带 compat/*.o（avpriv_strtod）+ 开 mlp 解码器（mlpdsp_init_arm）\u0000",
         "feat(ijk): CI 重编 libijkwdzffmpeg.so（ffmpeg 4.0.5 + mp2/mp1/ac3/eac3/dca/opus/vorbis/wma 等解码器）\u0000",
         "— surface 回调早于 playerManager 时不再 NPE 丢链，+500ms 补一次 restore\u0000",
@@ -27,8 +28,7 @@
         "fix(4.4): 淡出后 scrim 残留阴影；按键不再把已隐藏的菜单层 alpha 调回(换台误弹菜单)\u0000",
         "fix(osd): 源 x/y chip 常驻不再被宽度裁剪砍掉；删除分类名标签\u0000",
         "— 实现 pausedByUser 状态与真 pause/resume\u0000",
-        "— TextureView 换 Surface 后重新绑定，新 Surface 需 release 旧的\u0000",
-        "feat(diag): /diag.html 不再整表刷新（未贴底时挂起，贴底才增量追加）；IJK 失败落盘到日志\u0000"
+        "— TextureView 换 Surface 后重新绑定，新 Surface 需 release 旧的\u0000"
       ]
     }
   ],

@@ -1,8 +1,9 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2027-01-01 12:29",
+  "date": "2027-01-01 14:11",
   "changes": [
+    "fix(4.4): 淡出后 scrim 残留阴影；按键不再把已隐藏的菜单层 alpha 调回(换台误弹菜单)\u0000",
     "fix(osd): 源 x/y chip 常驻不再被宽度裁剪砍掉；删除分类名标签\u0000",
     "— 实现 pausedByUser 状态与真 pause/resume\u0000",
     "— TextureView 换 Surface 后重新绑定，新 Surface 需 release 旧的\u0000",
@@ -11,14 +12,14 @@
     "10000；headers 走 :headers 选项；错误信息带 url\u0000",
     "feat(player): 换 IJK 内核（FFmpeg 软解，4.4 上 HEVC 不再半屏）；移除无画面自动切软解\u0000",
     "chore(sdk): rebuild libmintvsdk.so",
-    "chore(relay): rebuild libmintvrelay.so",
-    "fix(httpc): 默认 UA 改成 ffmpeg 同款 Lavf/61.1.100（内置 ffmpeg 7.0.2 的 libavformat 版本）\u0000"
+    "chore(relay): rebuild libmintvrelay.so"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2027-01-01 12:29",
+      "date": "2027-01-01 14:11",
       "changes": [
+        "fix(4.4): 淡出后 scrim 残留阴影；按键不再把已隐藏的菜单层 alpha 调回(换台误弹菜单)\u0000",
         "fix(osd): 源 x/y chip 常驻不再被宽度裁剪砍掉；删除分类名标签\u0000",
         "— 实现 pausedByUser 状态与真 pause/resume\u0000",
         "— TextureView 换 Surface 后重新绑定，新 Surface 需 release 旧的\u0000",
@@ -27,8 +28,7 @@
         "10000；headers 走 :headers 选项；错误信息带 url\u0000",
         "feat(player): 换 IJK 内核（FFmpeg 软解，4.4 上 HEVC 不再半屏）；移除无画面自动切软解\u0000",
         "chore(sdk): rebuild libmintvsdk.so",
-        "chore(relay): rebuild libmintvrelay.so",
-        "fix(httpc): 默认 UA 改成 ffmpeg 同款 Lavf/61.1.100（内置 ffmpeg 7.0.2 的 libavformat 版本）\u0000"
+        "chore(relay): rebuild libmintvrelay.so"
       ]
     }
   ],

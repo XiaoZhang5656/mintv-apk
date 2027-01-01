@@ -1,8 +1,9 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2027-01-01 20:19",
+  "date": "2027-01-01 22:16",
   "changes": [
+    "— surface 回调早于 playerManager 时不再 NPE 丢链，+500ms 补一次 restore\u0000",
     "kit 残留 so；APK 预计 -27MB\u0000",
     "fix(4.4): NotifyBar 淡出后 GONE 并复位 alpha（4.4 上 alpha=0 视图仍可能残留一层）\u0000",
     "fix(4.4): 淡出后 scrim 残留阴影；按键不再把已隐藏的菜单层 alpha 调回(换台误弹菜单)\u0000",
@@ -11,14 +12,14 @@
     "— TextureView 换 Surface 后重新绑定，新 Surface 需 release 旧的\u0000",
     "feat(diag): /diag.html 不再整表刷新（未贴底时挂起，贴底才增量追加）；IJK 失败落盘到日志\u0000",
     "fix(ijk): 界面只显示播放失败，what/url 写进 logcat\u0000",
-    "10000；headers 走 :headers 选项；错误信息带 url\u0000",
-    "feat(player): 换 IJK 内核（FFmpeg 软解，4.4 上 HEVC 不再半屏）；移除无画面自动切软解\u0000"
+    "10000；headers 走 :headers 选项；错误信息带 url\u0000"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2027-01-01 20:19",
+      "date": "2027-01-01 22:16",
       "changes": [
+        "— surface 回调早于 playerManager 时不再 NPE 丢链，+500ms 补一次 restore\u0000",
         "kit 残留 so；APK 预计 -27MB\u0000",
         "fix(4.4): NotifyBar 淡出后 GONE 并复位 alpha（4.4 上 alpha=0 视图仍可能残留一层）\u0000",
         "fix(4.4): 淡出后 scrim 残留阴影；按键不再把已隐藏的菜单层 alpha 调回(换台误弹菜单)\u0000",
@@ -27,8 +28,7 @@
         "— TextureView 换 Surface 后重新绑定，新 Surface 需 release 旧的\u0000",
         "feat(diag): /diag.html 不再整表刷新（未贴底时挂起，贴底才增量追加）；IJK 失败落盘到日志\u0000",
         "fix(ijk): 界面只显示播放失败，what/url 写进 logcat\u0000",
-        "10000；headers 走 :headers 选项；错误信息带 url\u0000",
-        "feat(player): 换 IJK 内核（FFmpeg 软解，4.4 上 HEVC 不再半屏）；移除无画面自动切软解\u0000"
+        "10000；headers 走 :headers 选项；错误信息带 url\u0000"
       ]
     }
   ],

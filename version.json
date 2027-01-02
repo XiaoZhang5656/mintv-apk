@@ -1,9 +1,10 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2027-01-02 03:47",
+  "date": "2027-01-02 04:40",
   "changes": [
     "chore(sdk): rebuild libmintvsdk.so",
+    "perf(switch): tracker 明文响应兜底(22B peers:[] 不再丢弃) + join 首次延迟150ms/超时5s，减少换台时 tracker 抢连接\u0000",
     "chore(relay): rebuild libmintvrelay.so",
     "— tracker 熔断由 join 成功清掉 + DNS 缓存 + 换台立刻关旧 SDK 频道 + IJK 快速探测(0.5s/512K, 失败回退默认)\u0000",
     "docs(ijkffmpeg): 注释更正为 ijk ffmpeg fork（ABI 必须同源）\u0000",
@@ -11,15 +12,15 @@
     "- 压成了 -，SRC 用实际目录名\u0000",
     "-ijk0.8.25--20200221--001）—— 旧 so 的 AVPacket/AVStream 布局与上游 4.0.5 不同，混用导致 avformat_find_stream_info 空指针闪退\u0000",
     "fix(ui): 播放失败只在顶部通知条显示，去掉 OSD 底部重复的「播放失败」状态行\u0000",
-    "fix(ijkffmpeg): 编入 libavformat/ijkutils.c（ijkav_register_* 符号）+ 开 async 协议\u0000",
-    "v1 的 libijkwdzffmpeg.so 覆盖 AAR 旧 ffmpeg（带 mp2/ac3 解码器）\u0000"
+    "fix(ijkffmpeg): 编入 libavformat/ijkutils.c（ijkav_register_* 符号）+ 开 async 协议\u0000"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2027-01-02 03:47",
+      "date": "2027-01-02 04:40",
       "changes": [
         "chore(sdk): rebuild libmintvsdk.so",
+        "perf(switch): tracker 明文响应兜底(22B peers:[] 不再丢弃) + join 首次延迟150ms/超时5s，减少换台时 tracker 抢连接\u0000",
         "chore(relay): rebuild libmintvrelay.so",
         "— tracker 熔断由 join 成功清掉 + DNS 缓存 + 换台立刻关旧 SDK 频道 + IJK 快速探测(0.5s/512K, 失败回退默认)\u0000",
         "docs(ijkffmpeg): 注释更正为 ijk ffmpeg fork（ABI 必须同源）\u0000",
@@ -27,8 +28,7 @@
         "- 压成了 -，SRC 用实际目录名\u0000",
         "-ijk0.8.25--20200221--001）—— 旧 so 的 AVPacket/AVStream 布局与上游 4.0.5 不同，混用导致 avformat_find_stream_info 空指针闪退\u0000",
         "fix(ui): 播放失败只在顶部通知条显示，去掉 OSD 底部重复的「播放失败」状态行\u0000",
-        "fix(ijkffmpeg): 编入 libavformat/ijkutils.c（ijkav_register_* 符号）+ 开 async 协议\u0000",
-        "v1 的 libijkwdzffmpeg.so 覆盖 AAR 旧 ffmpeg（带 mp2/ac3 解码器）\u0000"
+        "fix(ijkffmpeg): 编入 libavformat/ijkutils.c（ijkav_register_* 符号）+ 开 async 协议\u0000"
       ]
     }
   ],

@@ -1,8 +1,9 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2027-01-02 15:21",
+  "date": "2027-01-02 19:00",
   "changes": [
+    "fix(native): worker 崩后自愈（dead runtime 可重新 native.open + Export threw 置 runtimeDirty）+ FindClass/native…",
     "— NEON 版要求宽高为 8 的倍数，否则走标量 C（wrapper 层拦截）\u0000",
     "— 给 HEVC 帧加 16 行/列 padding（avcodec_align_dimensions2）\u0000",
     "chore(sdk): rebuild libmintvsdk.so",
@@ -11,14 +12,14 @@
     "chore(relay): rebuild libmintvrelay.so",
     "— tracker 熔断由 join 成功清掉 + DNS 缓存 + 换台立刻关旧 SDK 频道 + IJK 快速探测(0.5s/512K, 失败回退默认)\u0000",
     "docs(ijkffmpeg): 注释更正为 ijk ffmpeg fork（ABI 必须同源）\u0000",
-    "u 下报错）\u0000",
-    "- 压成了 -，SRC 用实际目录名\u0000"
+    "u 下报错）\u0000"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2027-01-02 15:21",
+      "date": "2027-01-02 19:00",
       "changes": [
+        "fix(native): worker 崩后自愈（dead runtime 可重新 native.open + Export threw 置 runtimeDirty）+ FindClass/native…",
         "— NEON 版要求宽高为 8 的倍数，否则走标量 C（wrapper 层拦截）\u0000",
         "— 给 HEVC 帧加 16 行/列 padding（avcodec_align_dimensions2）\u0000",
         "chore(sdk): rebuild libmintvsdk.so",
@@ -27,8 +28,7 @@
         "chore(relay): rebuild libmintvrelay.so",
         "— tracker 熔断由 join 成功清掉 + DNS 缓存 + 换台立刻关旧 SDK 频道 + IJK 快速探测(0.5s/512K, 失败回退默认)\u0000",
         "docs(ijkffmpeg): 注释更正为 ijk ffmpeg fork（ABI 必须同源）\u0000",
-        "u 下报错）\u0000",
-        "- 压成了 -，SRC 用实际目录名\u0000"
+        "u 下报错）\u0000"
       ]
     }
   ],

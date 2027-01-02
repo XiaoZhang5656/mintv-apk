@@ -1,8 +1,9 @@
 {
   "versionCode": 0,
   "versionName": "0.15.${gitHash}",
-  "date": "2027-01-02 03:48",
+  "date": "2027-01-02 11:04",
   "changes": [
+    "docs(ijkffmpeg): 注释更正为 ijk ffmpeg fork（ABI 必须同源）\u0000",
     "u 下报错）\u0000",
     "- 压成了 -，SRC 用实际目录名\u0000",
     "-ijk0.8.25--20200221--001）—— 旧 so 的 AVPacket/AVStream 布局与上游 4.0.5 不同，混用导致 avformat_find_stream_info 空指针闪退\u0000",
@@ -11,14 +12,14 @@
     "v1 的 libijkwdzffmpeg.so 覆盖 AAR 旧 ffmpeg（带 mp2/ac3 解码器）\u0000",
     "fix(ijkffmpeg): application.c 用绝对路径（cwd 已 cd 到 ffmpeg 源码目录）\u0000",
     "fix(ijkffmpeg): 编入 ijk 的 av_application_* 补丁（application.c/h）\u0000",
-    "fix(ijkffmpeg): 链接带 compat/*.o（avpriv_strtod）+ 开 mlp 解码器（mlpdsp_init_arm）\u0000",
-    "feat(ijk): CI 重编 libijkwdzffmpeg.so（ffmpeg 4.0.5 + mp2/mp1/ac3/eac3/dca/opus/vorbis/wma 等解码器）\u0000"
+    "fix(ijkffmpeg): 链接带 compat/*.o（avpriv_strtod）+ 开 mlp 解码器（mlpdsp_init_arm）\u0000"
   ],
   "history": [
     {
       "version": "0.15.${gitHash}",
-      "date": "2027-01-02 03:48",
+      "date": "2027-01-02 11:04",
       "changes": [
+        "docs(ijkffmpeg): 注释更正为 ijk ffmpeg fork（ABI 必须同源）\u0000",
         "u 下报错）\u0000",
         "- 压成了 -，SRC 用实际目录名\u0000",
         "-ijk0.8.25--20200221--001）—— 旧 so 的 AVPacket/AVStream 布局与上游 4.0.5 不同，混用导致 avformat_find_stream_info 空指针闪退\u0000",
@@ -27,8 +28,7 @@
         "v1 的 libijkwdzffmpeg.so 覆盖 AAR 旧 ffmpeg（带 mp2/ac3 解码器）\u0000",
         "fix(ijkffmpeg): application.c 用绝对路径（cwd 已 cd 到 ffmpeg 源码目录）\u0000",
         "fix(ijkffmpeg): 编入 ijk 的 av_application_* 补丁（application.c/h）\u0000",
-        "fix(ijkffmpeg): 链接带 compat/*.o（avpriv_strtod）+ 开 mlp 解码器（mlpdsp_init_arm）\u0000",
-        "feat(ijk): CI 重编 libijkwdzffmpeg.so（ffmpeg 4.0.5 + mp2/mp1/ac3/eac3/dca/opus/vorbis/wma 等解码器）\u0000"
+        "fix(ijkffmpeg): 链接带 compat/*.o（avpriv_strtod）+ 开 mlp 解码器（mlpdsp_init_arm）\u0000"
       ]
     }
   ],
